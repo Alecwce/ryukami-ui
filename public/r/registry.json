@@ -1,8 +1,8 @@
 {
   "name": "ryukami-ui",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "edition": "Scorch Dragon // Velgrynd Tribute Edition",
-  "stack": "Astro 7.4 + Tailwind CSS 4.3 + TypeScript 7.0",
+  "stack": "Astro 7.4 + Tailwind CSS 4.3 + TypeScript 7.1",
   "totalItems": 35,
   "integrity": {
     "src/components/Button.astro": "b5133200bd4a3e7fb0089cedf4358bb369410b3b72d13d0b8a9c138f916b3e47",
@@ -32,16 +32,16 @@
     "src/components/Modal.astro": "a951d51da96b037d5f4a4c7f5b3a9814f2d88f546e7d79363c81489b16a107c7",
     "src/components/Drawer.astro": "9cda38443d2769f3111b83d8a9349e18bbe39e25a94a6c5802ad84729e125bdc",
     "src/components/ToastContainer.astro": "1f71abbe0518e1385d65f44d78894a9619557f53ba130ffc405d9cdd55ab2a9e",
-    "src/components/CommandPalette.astro": "53fce32dbd40c4049ed65cad77a892b6041b189572f094a8f8af8e448888ed3c",
+    "src/components/CommandPalette.astro": "863475c82f5cc573790745fa2522c4576755121b75112604f06ac901d895ab33",
     "src/data/registry.ts": "68f6424af5fcee534c130bf810f3bd80ec935bed2188538b9087a5b825b4465c",
-    "src/data/blocks.ts": "1a42fd783b46b0d6b7fa5c862090eaeb449d14c2e2ada2f034cbb705868f5fa0",
+    "src/data/blocks.ts": "54c313473d5219e6db7a48a255d60f77f49a839ea7d9438edf96fe34fce5e37a",
     "src/data/component-props.ts": "35bf51c4dfacdbb9a75be9e8841742ea8428b74493425fa0c341b9dbe0a7e15c",
     "src/data/component-snippets.ts": "2ef7e103943776e97e94c532caf1962e6fd9402fc5dc1c07860cd2a1c2ba2b83",
     "src/components/BentoGrid.astro": "fbe696bee12e4f752037a90fc7ea09501e20d1cc3a2c8c6f3aeb4aa1a8ca5dad",
     "src/components/DataTable.astro": "f36117c7d288b8e6c86622db864d641140e197fbfb0715b92585a190e8db1089",
     "src/components/CodeBlock.astro": "43e77b8df8b545b77a8e3942c10ca16bf67f21904eba067ae3ee54f94a32ede1",
     "src/components/AudioSynth.astro": "19dbc772f25deaad6e5404a57876aac22bc6453867b6c80d4799696846210820",
-    "src/components/TerminalEmulator.astro": "801672c4efdc0092d68d794c76531ef0f8741b58b1f32fbdb1d815a1b1e88b79",
+    "src/components/TerminalEmulator.astro": "78c1b554782f4023440dcab57fb2afb01b9b930062da89d873a3596bb0811b85",
     "src/components/ComponentPreview.astro": "1d2f8ff6599bd4bea291c795bfbd251160b0f67b339e7bd168f72db94dbfa5c5",
     "src/data/multi-framework.ts": "58bf2f290455a4b067774024f7df3420198b91d83d9a4599d67b56d46603b58d",
     "src/components/ThemeStudio.astro": "4940545fd11647d0f93ba8461af4bc75f37adb3cf563964648e35d8b45213aeb",
@@ -359,7 +359,7 @@
         "kbd"
       ],
       "hidden": false,
-      "sha256": "53fce32dbd40c4049ed65cad77a892b6041b189572f094a8f8af8e448888ed3c",
+      "sha256": "863475c82f5cc573790745fa2522c4576755121b75112604f06ac901d895ab33",
       "endpoint": "/r/command-palette.json",
       "target": "src/components/CommandPalette.astro"
     },
@@ -420,7 +420,7 @@
       "description": "Consola interactiva en vivo con comandos (neofetch, status, dragon, cli, theme, clear).",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "801672c4efdc0092d68d794c76531ef0f8741b58b1f32fbdb1d815a1b1e88b79",
+      "sha256": "78c1b554782f4023440dcab57fb2afb01b9b930062da89d873a3596bb0811b85",
       "endpoint": "/r/terminal-emulator.json",
       "target": "src/components/TerminalEmulator.astro"
     },

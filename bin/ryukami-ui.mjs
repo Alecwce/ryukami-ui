@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // @ts-check
 /**
- * RYUKAMI-UI CLI v2.4.0 // Scorch Design System Component Installer & MCP Server
+ * RYUKAMI-UI CLI v2.4.1 // Scorch Design System Component Installer & MCP Server
  * Uso:
  *   ryukami-ui init [--dir <ruta>] [--overwrite] [--obsidian]
  *   ryukami-ui list
@@ -20,7 +20,6 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const CLI_ROOT = path.resolve(__dirname, '..');
 const LOCAL_REGISTRY_DIR = path.join(CLI_ROOT, 'public', 'r');
-const CLI_USER_AGENT = 'ryukami-ui-cli/2.4.0';
 
 function readPackageVersion() {
   try {
@@ -30,6 +29,8 @@ function readPackageVersion() {
     return '0.0.0';
   }
 }
+
+const CLI_USER_AGENT = `ryukami-ui-cli/${readPackageVersion()}`;
 
 /** Códigos de salida estables para scripts y CI. */
 const EXIT = { OK: 0, ERROR: 1, USAGE: 2, INTEGRITY: 3, NETWORK: 4 };
@@ -261,7 +262,7 @@ const C = {
 
 function printBanner() {
   console.log('');
-  console.log(`${C.bgRed}${C.bold} RYUKAMI-UI CLI v2.4.0 ${C.reset} ${C.bgBlack}${C.bold} SCORCH DESIGN SYSTEM ${C.reset}`);
+  console.log(`${C.bgRed}${C.bold} RYUKAMI-UI CLI v${readPackageVersion()} ${C.reset} ${C.bgBlack}${C.bold} SCORCH DESIGN SYSTEM ${C.reset}`);
   console.log(`${C.dim}──────────────────────────────────────────────────────────────────────${C.reset}`);
 }
 

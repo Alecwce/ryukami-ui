@@ -12,6 +12,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT_DIR, 'public', 'r');
+const packageJson = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'package.json'), 'utf-8'));
 
 export interface RegistryItemDef {
   name: string;
@@ -489,7 +490,7 @@ const designTokens = {
   meta: {
     name: 'Scorch-CLI Design System (Velgrynd Edition)',
     version: '4.1.0',
-    uiVersion: '2.4.0',
+    uiVersion: packageJson.version,
     author: 'Ryukami Labs (Alecwce)',
     license: 'MIT',
     updatedAt: '2026-10-28',
@@ -578,7 +579,6 @@ fs.writeFileSync(
   'utf-8'
 );
 
-const packageJson = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'package.json'), 'utf-8'));
 const visibleCount = registryIndex.filter((item) => !item.hidden).length;
 
 // Manifiesto de integridad: hash de CADA archivo publicado. El CLI lo usa para
@@ -600,7 +600,7 @@ const masterRegistry = {
   name: 'ryukami-ui',
   version: packageJson.version,
   edition: 'Scorch Dragon // Velgrynd Tribute Edition',
-  stack: 'Astro 7.4 + Tailwind CSS 4.3 + TypeScript 7.0',
+  stack: 'Astro 7.4 + Tailwind CSS 4.3 + TypeScript 7.1',
   ...(updatedAt ? { updatedAt } : {}),
   totalItems: visibleCount,
   integrity,

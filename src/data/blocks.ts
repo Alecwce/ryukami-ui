@@ -105,7 +105,7 @@ export const BLOCKS_DATA: BlockItem[] = [
     title: 'Neo-Brutalist Multi-Column Footer',
     category: 'MARKETING',
     description: 'Pie de página de 4 columnas con enlaces organizados, licencia MIT y botón de retorno al inicio.',
-    snippet: `import FooterBlock from '@/blocks/FooterBlock.astro';\n\n<FooterBlock version="v2.4.0" />`,
+    snippet: `import FooterBlock from '@/blocks/FooterBlock.astro';\n\n<FooterBlock version="v2.4.1" />`,
     dependencies: ['badge'],
   },
 ];
