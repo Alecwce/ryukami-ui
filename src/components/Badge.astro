@@ -7,11 +7,11 @@ export interface Props {
 const { variant = 'crimson', class: className = '' } = Astro.props;
 
 const variantStyles = {
-  crimson: 'bg-scorch-crimson text-white border-black dark:border-white shadow-brutal-sm',
-  cyan: 'bg-scorch-cyan text-black border-black dark:border-white shadow-brutal-sm',
-  gold: 'bg-scorch-gold text-black border-black dark:border-white shadow-brutal-sm',
+  crimson: 'bg-scorch-crimson text-white border-black dark:border-scorch-crimson shadow-brutal-sm',
+  cyan: 'bg-scorch-cyan text-black border-black dark:border-scorch-crimson shadow-brutal-sm',
+  gold: 'bg-scorch-gold text-black border-black dark:border-scorch-crimson shadow-brutal-sm',
   outline: 'bg-white dark:bg-slate-800 text-current border-current shadow-accent-current',
-  dark: 'bg-black text-white dark:bg-slate-900 border-black dark:border-white shadow-accent-cyan',
+  dark: 'bg-black text-white dark:bg-slate-900 border-black dark:border-scorch-crimson shadow-accent-cyan',
 };
 ---
 

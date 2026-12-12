@@ -26,7 +26,7 @@ const serializedBlocks = BLOCKS_DATA.map((b) => ({
   id="scorch-cmd-palette"
   closedby="any"
   aria-labelledby="cmdPaletteTitle"
-  class="tui-window w-[calc(100vw-2rem)] max-w-xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border-2 border-black dark:border-slate-200 shadow-brutal-xl p-0 font-mono"
+  class="tui-window w-[calc(100vw-2rem)] max-w-xl bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 border-2 border-black dark:border-scorch-crimson shadow-brutal-xl p-0 font-mono"
   data-components={JSON.stringify(serializedComponents)}
   data-blocks={JSON.stringify(serializedBlocks)}
 >
@@ -53,7 +53,7 @@ const serializedBlocks = BLOCKS_DATA.map((b) => ({
   </div>
 
   <!-- Buscador en Tiempo Real -->
-  <div class="p-3 border-b-2 border-black dark:border-slate-700 bg-slate-100 dark:bg-slate-950 flex items-center gap-2.5 focus-within:ring-2 focus-within:ring-scorch-crimson">
+  <div class="p-3 border-b-2 border-black dark:border-slate-800 bg-slate-100 dark:bg-slate-950 flex items-center gap-2.5 focus-within:ring-2 focus-within:ring-scorch-crimson">
     <span class="text-scorch-crimson font-extrabold text-sm select-none">&gt;_</span>
     <input
       id="cmd-search-input"
@@ -70,7 +70,7 @@ const serializedBlocks = BLOCKS_DATA.map((b) => ({
   </div>
 
   <!-- Pie de Consola -->
-  <div class="px-3 py-2 border-t-2 border-black dark:border-slate-700 bg-slate-50 dark:bg-slate-950 flex flex-wrap justify-between items-center gap-2 text-[11px] opacity-80">
+  <div class="px-3 py-2 border-t-2 border-black dark:border-slate-800 bg-slate-50 dark:bg-slate-950 flex flex-wrap justify-between items-center gap-2 text-[11px] opacity-80">
     <div class="flex items-center gap-3">
       <span><Kbd>↑</Kbd> <Kbd>↓</Kbd> Navegar</span>
       <span><Kbd>Enter</Kbd> Abrir</span>
@@ -291,11 +291,11 @@ const serializedBlocks = BLOCKS_DATA.map((b) => ({
         if (isSelected) {
           badgeBg = 'bg-black text-scorch-gold';
         } else if (cmd.category === 'COMPONENTS') {
-          badgeBg = 'bg-scorch-cyan/20 text-sky-800 dark:text-scorch-cyan border-scorch-cyan';
+          badgeBg = 'bg-scorch-cyan/20 text-scorch-cyan-text dark:text-scorch-cyan border-scorch-cyan';
         } else if (cmd.category === 'BLOCKS') {
           badgeBg = 'bg-scorch-gold/20 text-scorch-gold-text dark:text-scorch-gold border-scorch-gold';
         } else if (cmd.category === 'DOCS') {
-          badgeBg = 'bg-emerald-500/20 text-emerald-800 dark:text-emerald-400 border-emerald-500';
+          badgeBg = 'bg-scorch-gold/20 text-scorch-gold-text dark:text-scorch-gold border-scorch-gold';
         }
 
         btn.innerHTML = `

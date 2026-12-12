@@ -23,10 +23,10 @@ const lines = code.trim().split('\n');
 function getRowStyle(line: string) {
   if (!isDiff) return '';
   if (line.startsWith('+')) {
-    return 'bg-emerald-500/15 text-emerald-300 border-l-2 border-emerald-400 pl-2 -ml-2';
+    return 'bg-scorch-gold/15 text-scorch-gold border-l-2 border-scorch-gold pl-2 -ml-2';
   }
   if (line.startsWith('-')) {
-    return 'bg-red-500/15 text-[#FF6B78] border-l-2 border-scorch-crimson pl-2 -ml-2';
+    return 'bg-scorch-crimson/15 text-[#FF6B78] border-l-2 border-scorch-crimson pl-2 -ml-2';
   }
   return '';
 }
@@ -41,7 +41,7 @@ function getLineColor(line: string) {
     return 'text-scorch-gold font-bold';
   }
   if (trimmed.startsWith('import ') || trimmed.startsWith('export ') || trimmed.startsWith('from ')) {
-    return 'text-sky-300';
+    return 'text-scorch-cyan';
   }
   return 'text-slate-200';
 }

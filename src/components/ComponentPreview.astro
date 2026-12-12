@@ -153,13 +153,13 @@ const lineNumbers = (text) =>
   {propsDoc && propsDoc.length > 0 && (
     <div class="props-content hidden p-4 bg-white dark:bg-slate-950 font-mono text-xs overflow-x-auto border-t-2 border-black dark:border-slate-800">
       <div class="overflow-x-auto w-full">
-        <table class="w-full border-collapse border-2 border-black dark:border-slate-700 text-left">
+        <table class="w-full border-collapse border-2 border-black dark:border-scorch-crimson text-left">
           <thead>
-            <tr class="bg-black text-white dark:bg-slate-900 border-b-2 border-black dark:border-slate-700 text-[11px] uppercase tracking-wider">
-              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-700">Prop</th>
-              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-700">Tipo TypeScript</th>
-              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-700">Default</th>
-              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-700">Descripción</th>
+            <tr class="bg-black text-white dark:bg-slate-900 border-b-2 border-black dark:border-slate-800 text-[11px] uppercase tracking-wider">
+              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-800">Prop</th>
+              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-800">Tipo TypeScript</th>
+              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-800">Default</th>
+              <th class="p-2.5 font-extrabold border-r border-slate-800 dark:border-slate-800">Descripción</th>
               <th class="p-2.5 font-extrabold">Variantes</th>
             </tr>
           </thead>
@@ -169,7 +169,7 @@ const lineNumbers = (text) =>
                 <td class="p-2.5 font-extrabold text-scorch-crimson dark:text-scorch-cyan border-r border-black/10 dark:border-slate-800 whitespace-nowrap">
                   {item.name}
                 </td>
-                <td class="p-2.5 border-r border-black/10 dark:border-slate-800 text-sky-800 dark:text-sky-300 font-bold whitespace-nowrap">
+                <td class="p-2.5 border-r border-black/10 dark:border-slate-800 text-scorch-cyan-text dark:text-scorch-cyan font-bold whitespace-nowrap">
                   <code>{item.type}</code>
                 </td>
                 <td class="p-2.5 border-r border-black/10 dark:border-slate-800 text-slate-600 dark:text-slate-400 whitespace-nowrap">
@@ -182,7 +182,7 @@ const lineNumbers = (text) =>
                   {item.variants && item.variants.length > 0 ? (
                     <div class="flex flex-wrap gap-1">
                       {item.variants.map((v) => (
-                        <span class="bg-slate-100 dark:bg-slate-900 px-1.5 py-0.5 border border-black/40 dark:border-slate-700 text-[10px] font-bold">
+                        <span class="bg-slate-100 dark:bg-slate-900 px-1.5 py-0.5 border border-black/40 dark:border-scorch-crimson text-[10px] font-bold">
                           {v}
                         </span>
                       ))}
@@ -285,11 +285,11 @@ const lineNumbers = (text) =>
           if (copyText && copyIcon) {
             const originalText = copyText.textContent;
             copyText.textContent = 'COPIADO';
-            copyBtn.classList.add('bg-emerald-400');
+            copyBtn.classList.add('bg-scorch-gold');
 
             setTimeout(() => {
               copyText.textContent = originalText;
-              copyBtn.classList.remove('bg-emerald-400');
+              copyBtn.classList.remove('bg-scorch-gold');
             }, 2000);
           }
         } catch (err) {

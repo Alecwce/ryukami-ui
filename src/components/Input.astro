@@ -42,7 +42,7 @@ const describedBy = error ? errorId : hint ? hintId : undefined;
 
   <div class="relative flex items-stretch">
     {prefix && (
-      <span class="inline-flex items-center px-3 bg-slate-900 text-scorch-cyan border-2 border-r-0 border-black dark:border-slate-700 font-extrabold select-none">
+      <span class="inline-flex items-center px-3 bg-slate-900 text-scorch-cyan border-2 border-r-0 border-black dark:border-scorch-crimson font-extrabold select-none">
         {prefix}
       </span>
     )}
@@ -57,7 +57,7 @@ const describedBy = error ? errorId : hint ? hintId : undefined;
       required={required}
       aria-invalid={error ? 'true' : undefined}
       aria-describedby={describedBy}
-      class={`w-full bg-white dark:bg-slate-900 border-2 border-black dark:border-slate-700 px-3.5 py-2 text-xs md:text-sm font-mono shadow-brutal rounded-none outline-none placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:border-scorch-crimson focus:shadow-brutal-lg disabled:opacity-50 disabled:cursor-not-allowed ${
+      class={`w-full bg-white dark:bg-slate-900 border-2 border-black dark:border-scorch-crimson px-3.5 py-2 text-xs md:text-sm font-mono shadow-brutal rounded-none outline-none placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:border-scorch-crimson focus:shadow-brutal-lg disabled:opacity-50 disabled:cursor-not-allowed ${
         error ? 'border-scorch-crimson' : ''
       }`}
     />

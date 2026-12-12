@@ -5,48 +5,48 @@
   "stack": "Astro 7.4 + Tailwind CSS 4.3 + TypeScript 7.0",
   "totalItems": 35,
   "integrity": {
-    "src/components/Button.astro": "953e82e3da4ca73fae56cabd910ad6e3d08882db64f991bfdb9eb750f4398e23",
-    "src/components/Badge.astro": "00ac463693c3f76fbf2a73338e635d3bc966a58f88783ea7588300327b69b93c",
+    "src/components/Button.astro": "b5133200bd4a3e7fb0089cedf4358bb369410b3b72d13d0b8a9c138f916b3e47",
+    "src/components/Badge.astro": "1b7c99efe53f4ac0887b7cf451be5b6686bc0077dd1f626376e515ef5217caa8",
     "src/components/Card.astro": "c7be9974356e0b42546654972135b5cc74725ed452ca89a8eae168bd4231c484",
     "src/components/Kbd.astro": "8bc3b339eb02b7fda0f3a993dc7d7220e2cac17cab40f058ff85d0cd2bcda8a0",
-    "src/components/ProgressBar.astro": "d5e98089d441d462cf6dea00f221b2cc3e66daaf77accf9dff76d1a1b7bc5b03",
-    "src/components/Avatar.astro": "f1ee3339b4aad6bbded56bf310215005f8d1338c735f82c1697a78be26ddf18a",
-    "src/components/Skeleton.astro": "9067b660338f63d3d49b404c257ae3e8551e1798b2255da838d28774d7df2b40",
-    "src/components/StatCard.astro": "b28dedac2539ebb4d8eb8450596a654d0382e04f78ef3d5f267f3152eec09763",
+    "src/components/ProgressBar.astro": "b5a36e7ef84485abec7f82cce025105aba2fa05944b47a5d3732189bc8172ee8",
+    "src/components/Avatar.astro": "a0e52982ebe2bd5134119d03faf367496eb3aa047a714e763e42457582e348db",
+    "src/components/Skeleton.astro": "ad0c5f4f3fadb52cec8bd61b5b9c848861694ae9278022fa4a20062fd5d24702",
+    "src/components/StatCard.astro": "8f14952a0fb012032206067c607c7b98818405a0cbc8d93a3cbe3902617ae3d0",
     "src/components/Tooltip.astro": "f8d66632b2d0a9a4b652928865eee9d197f65001bb6fbf0e0cd4f3869f7a1d9e",
-    "src/components/Input.astro": "e99a865a324910c97988d3355775e27828bc120f585a1e8f4939be7bed86674c",
-    "src/components/Textarea.astro": "8be5625f80c4374cb6e133d718acba27503de84be81bbba2a2c0d9e4d5470d00",
-    "src/components/Select.astro": "694eec4844e6f6861d4fc57c1bf184f855b69711be64cce057cc9b7be3731186",
-    "src/components/Slider.astro": "b0e2950a7175b49cd3a8ce0e73030250ffcee24626e71910ee46b8af0bff494b",
-    "src/components/RadioGroup.astro": "d5ac2de79273ca38a075ad922129b8fc1d87b4a32db10383a66987dc0be1c17a",
-    "src/components/Checkbox.astro": "d5f32cf9abdaf568548b0287cf84de327072a13a02b9c0c648500b0d8f3f3b68",
-    "src/components/Switch.astro": "2ef13bd29f72a6a7f59c487b7029d205168ac84b164b7fef55ed88f6e10cb0d7",
-    "src/components/Tabs.astro": "56cc7bbd0dbffd1af299a08615e4d01c47448abf62438979623c3882c1c89c79",
-    "src/components/Accordion.astro": "531f280d133bd548de375e0427921c97e45702bf58e13366e422412dde738b2c",
+    "src/components/Input.astro": "056ddc8f39ee9c352c049435a8170968b8901eacaef40fad7831c08f2f3e0382",
+    "src/components/Textarea.astro": "a50523f77b143dcc62f986a87986df70aa4b184feba8d5d674f35401fff4ec6e",
+    "src/components/Select.astro": "ab9b6b8185f7ab1f0aaf0c16355ab88ede63567ed1818de4ac43fe04ea4075cd",
+    "src/components/Slider.astro": "5563ab698d41dd2f4fc190a941a8d793403d2b3f2e4a4b2ae759a085368d6d3b",
+    "src/components/RadioGroup.astro": "05daf47d71173b81ea65a9e5150ac8e71780d2876040915e177bff061be6e885",
+    "src/components/Checkbox.astro": "9935aae5fb7c8478023d203e83a08536d60a314a950c3cc93784b6dac13248f0",
+    "src/components/Switch.astro": "a71ffac56bc41ad2d7126cedbc9543438eb0b2e0458306766012730856b76791",
+    "src/components/Tabs.astro": "97fa6d931e4c12c4f63497210a7554fb91aeb4eee805560e53a2538dd4ab201a",
+    "src/components/Accordion.astro": "142b28845f0c1d04485bb27261fbb5c1d95841a03ca1ed2c4b805c923f10334a",
     "src/components/Breadcrumb.astro": "4c2d65bbe0d79ccbc08b114235419f3dc514988b9f1276d27e537e3960d3867f",
     "src/components/Pagination.astro": "4401cdc9962c6222c425ce39827f3caff462260c70ec679693c21f474c331092",
-    "src/components/Popover.astro": "51ddf452b27b5141a94a6f4458269475aef5ac9534918679e754aba316d540c9",
+    "src/components/Popover.astro": "e3b6afdb15e04b0299a4139c31ed8a5e90757f9ed129c5f5afebee081930580e",
     "src/components/Icon.astro": "5fa8ef5f5e461bdb8e33f52de0ea87bba8d466f9651e2190c35f43316c85ff26",
-    "src/components/Alert.astro": "7f5fb9efcb66662eac32c0140b311cda721fcd5b4e9a3edf6177f9dd3566c456",
-    "src/components/Callout.astro": "99a3e2e0ccea9fe4e21b1807721ca08024aec514b27d08d584dce8d43358ad86",
-    "src/components/Modal.astro": "3ca3439d0d4cdef1568e4b7f5cc2225a4bb66ef48b5ddfe2bce93c93e5f336c7",
-    "src/components/Drawer.astro": "dfbf6c25ac3c90ac315ec8c0dc46a10bb54069f5f8cfd6ebb319303d7572ee35",
-    "src/components/ToastContainer.astro": "92b278888f7cb71691959ab32fa051cf6fa283bea938b4b7d20edee03c16fb6d",
-    "src/components/CommandPalette.astro": "4b9aa7da60476aa5e1fb84ef01aa82bbda03b78907f6d00ec089b7ad8257975f",
+    "src/components/Alert.astro": "8d8ae5ab96f385eead759b1a5c0e895f9f9143f7024a6ed56f5bd410ae04dbc0",
+    "src/components/Callout.astro": "d013714d791abc2cf6d85bb713e1339dfba8ce86034e110ee51ffcbf75f381b5",
+    "src/components/Modal.astro": "a951d51da96b037d5f4a4c7f5b3a9814f2d88f546e7d79363c81489b16a107c7",
+    "src/components/Drawer.astro": "9cda38443d2769f3111b83d8a9349e18bbe39e25a94a6c5802ad84729e125bdc",
+    "src/components/ToastContainer.astro": "1f71abbe0518e1385d65f44d78894a9619557f53ba130ffc405d9cdd55ab2a9e",
+    "src/components/CommandPalette.astro": "53fce32dbd40c4049ed65cad77a892b6041b189572f094a8f8af8e448888ed3c",
     "src/data/registry.ts": "68f6424af5fcee534c130bf810f3bd80ec935bed2188538b9087a5b825b4465c",
     "src/data/blocks.ts": "1a42fd783b46b0d6b7fa5c862090eaeb449d14c2e2ada2f034cbb705868f5fa0",
     "src/data/component-props.ts": "35bf51c4dfacdbb9a75be9e8841742ea8428b74493425fa0c341b9dbe0a7e15c",
     "src/data/component-snippets.ts": "2ef7e103943776e97e94c532caf1962e6fd9402fc5dc1c07860cd2a1c2ba2b83",
-    "src/components/BentoGrid.astro": "dc9d5133a68049024be195338890196c9825da9849da6e5649b0cdb4381c93e1",
-    "src/components/DataTable.astro": "e8db29c1941268ea693dc215fa14ab139acef80a06f7e85d27dcf9a7bdc0a0e8",
-    "src/components/CodeBlock.astro": "a68f564daa55bd4000bc2050449f346b6fb433e694e96ad956c35e44ef59cab4",
+    "src/components/BentoGrid.astro": "fbe696bee12e4f752037a90fc7ea09501e20d1cc3a2c8c6f3aeb4aa1a8ca5dad",
+    "src/components/DataTable.astro": "f36117c7d288b8e6c86622db864d641140e197fbfb0715b92585a190e8db1089",
+    "src/components/CodeBlock.astro": "43e77b8df8b545b77a8e3942c10ca16bf67f21904eba067ae3ee54f94a32ede1",
     "src/components/AudioSynth.astro": "19dbc772f25deaad6e5404a57876aac22bc6453867b6c80d4799696846210820",
-    "src/components/TerminalEmulator.astro": "346283df98d3ec08c1b6db0beead96dcd5845e9d64f93bed8dbf878728d212ba",
-    "src/components/ComponentPreview.astro": "1c6322126ed9b0268d4f7d770a074b8395fdf2860b5b391a90e6242ccb680e9a",
+    "src/components/TerminalEmulator.astro": "801672c4efdc0092d68d794c76531ef0f8741b58b1f32fbdb1d815a1b1e88b79",
+    "src/components/ComponentPreview.astro": "594c9868a78cd54a85b581a0f19cf8ff6077f784d81c713a1f9292e665905be2",
     "src/data/multi-framework.ts": "58bf2f290455a4b067774024f7df3420198b91d83d9a4599d67b56d46603b58d",
-    "src/components/ThemeStudio.astro": "919e2e0ccf907c39c8b70ec5be6a379273e5c6e712bf503059edf32f28ca849d",
-    "src/components/AsciiGenerator.astro": "dc3bbe32150475344b83d16a91866820850a178f04bedd63780ea1283aafbe6c",
-    "src/styles/global.css": "cdc441393c92c53be835177f01079d2f1f5dfd178e3016b58a079afdc29c8fe7"
+    "src/components/ThemeStudio.astro": "4940545fd11647d0f93ba8461af4bc75f37adb3cf563964648e35d8b45213aeb",
+    "src/components/AsciiGenerator.astro": "ca995d0641a4670ddcfe21a2abae3fa8781aa8dcffb8d758a6261898ffd56c9d",
+    "src/styles/global.css": "16496d10edaff61c8e730c652fcb9ebeced543263ba81de2c3f8effa3fac6d68"
   },
   "items": [
     {
@@ -56,7 +56,7 @@
       "description": "Botón mecánico Neo-Brutalista con 5 variantes y síntesis de clic Web Audio.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "953e82e3da4ca73fae56cabd910ad6e3d08882db64f991bfdb9eb750f4398e23",
+      "sha256": "b5133200bd4a3e7fb0089cedf4358bb369410b3b72d13d0b8a9c138f916b3e47",
       "endpoint": "/r/button.json",
       "target": "src/components/Button.astro"
     },
@@ -67,7 +67,7 @@
       "description": "Etiquetas y pastillas TUI de estado con sombra dura de -2px 2px.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "00ac463693c3f76fbf2a73338e635d3bc966a58f88783ea7588300327b69b93c",
+      "sha256": "1b7c99efe53f4ac0887b7cf451be5b6686bc0077dd1f626376e515ef5217caa8",
       "endpoint": "/r/badge.json",
       "target": "src/components/Badge.astro"
     },
@@ -100,7 +100,7 @@
       "description": "Barra de progreso segmentada estilo BIOS con lectura ASCII [████████░░░░] en vivo.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "d5e98089d441d462cf6dea00f221b2cc3e66daaf77accf9dff76d1a1b7bc5b03",
+      "sha256": "b5a36e7ef84485abec7f82cce025105aba2fa05944b47a5d3732189bc8172ee8",
       "endpoint": "/r/progress-bar.json",
       "target": "src/components/ProgressBar.astro"
     },
@@ -111,7 +111,7 @@
       "description": "Identificador cuadrado de operador TUI con indicador de estado (ONLINE/BUSY/IDLE).",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "f1ee3339b4aad6bbded56bf310215005f8d1338c735f82c1697a78be26ddf18a",
+      "sha256": "a0e52982ebe2bd5134119d03faf367496eb3aa047a714e763e42457582e348db",
       "endpoint": "/r/avatar.json",
       "target": "src/components/Avatar.astro"
     },
@@ -122,7 +122,7 @@
       "description": "Bloque de carga de búfer ASCII ([ ░░░ SYNC ░░░ ]) con estructura brutalista.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "9067b660338f63d3d49b404c257ae3e8551e1798b2255da838d28774d7df2b40",
+      "sha256": "ad0c5f4f3fadb52cec8bd61b5b9c848861694ae9278022fa4a20062fd5d24702",
       "endpoint": "/r/skeleton.json",
       "target": "src/components/Skeleton.astro"
     },
@@ -133,7 +133,7 @@
       "description": "Tarjeta de métrica KPI con delta porcentual (▲/▼) y sparkline ASCII [▁▂▃▅▆▇█].",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "b28dedac2539ebb4d8eb8450596a654d0382e04f78ef3d5f267f3152eec09763",
+      "sha256": "8f14952a0fb012032206067c607c7b98818405a0cbc8d93a3cbe3902617ae3d0",
       "endpoint": "/r/stat-card.json",
       "target": "src/components/StatCard.astro"
     },
@@ -155,7 +155,7 @@
       "description": "Campo de entrada brutalista con prefijo de terminal ($ / tcp://), hints y validación.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "e99a865a324910c97988d3355775e27828bc120f585a1e8f4939be7bed86674c",
+      "sha256": "056ddc8f39ee9c352c049435a8170968b8901eacaef40fad7831c08f2f3e0382",
       "endpoint": "/r/input.json",
       "target": "src/components/Input.astro"
     },
@@ -166,7 +166,7 @@
       "description": "Editor multilínea de búfer UTF-8 con contador en vivo de líneas y bytes.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "8be5625f80c4374cb6e133d718acba27503de84be81bbba2a2c0d9e4d5470d00",
+      "sha256": "a50523f77b143dcc62f986a87986df70aa4b184feba8d5d674f35401fff4ec6e",
       "endpoint": "/r/textarea.json",
       "target": "src/components/Textarea.astro"
     },
@@ -177,7 +177,7 @@
       "description": "Selector desplegable brutalista con prefijo OPT // e indicador mecánico.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "694eec4844e6f6861d4fc57c1bf184f855b69711be64cce057cc9b7be3731186",
+      "sha256": "ab9b6b8185f7ab1f0aaf0c16355ab88ede63567ed1818de4ac43fe04ea4075cd",
       "endpoint": "/r/select.json",
       "target": "src/components/Select.astro"
     },
@@ -188,7 +188,7 @@
       "description": "Control deslizante de rango con barra de caracteres ASCII [====|----] en tiempo real.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "b0e2950a7175b49cd3a8ce0e73030250ffcee24626e71910ee46b8af0bff494b",
+      "sha256": "5563ab698d41dd2f4fc190a941a8d793403d2b3f2e4a4b2ae759a085368d6d3b",
       "endpoint": "/r/slider.json",
       "target": "src/components/Slider.astro"
     },
@@ -199,7 +199,7 @@
       "description": "Selector exclusivo de opciones con indicadores de terminal ( • ) y (   ).",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "d5ac2de79273ca38a075ad922129b8fc1d87b4a32db10383a66987dc0be1c17a",
+      "sha256": "05daf47d71173b81ea65a9e5150ac8e71780d2876040915e177bff061be6e885",
       "endpoint": "/r/radio-group.json",
       "target": "src/components/RadioGroup.astro"
     },
@@ -210,7 +210,7 @@
       "description": "Casilla de verificación cuadrada con marca pixel-art (X) y descripción.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "d5f32cf9abdaf568548b0287cf84de327072a13a02b9c0c648500b0d8f3f3b68",
+      "sha256": "9935aae5fb7c8478023d203e83a08536d60a314a950c3cc93784b6dac13248f0",
       "endpoint": "/r/checkbox.json",
       "target": "src/components/Checkbox.astro"
     },
@@ -221,7 +221,7 @@
       "description": "Interruptor táctil deslizante (role=\"switch\") con variantes crimson, cyan y gold.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "2ef13bd29f72a6a7f59c487b7029d205168ac84b164b7fef55ed88f6e10cb0d7",
+      "sha256": "a71ffac56bc41ad2d7126cedbc9543438eb0b2e0458306766012730856b76791",
       "endpoint": "/r/switch.json",
       "target": "src/components/Switch.astro"
     },
@@ -232,7 +232,7 @@
       "description": "Paneles multipestaña TUI con navegación por flechas de teclado y sonido mecánico.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "56cc7bbd0dbffd1af299a08615e4d01c47448abf62438979623c3882c1c89c79",
+      "sha256": "97fa6d931e4c12c4f63497210a7554fb91aeb4eee805560e53a2538dd4ab201a",
       "endpoint": "/r/tabs.json",
       "target": "src/components/Tabs.astro"
     },
@@ -243,7 +243,7 @@
       "description": "Acordeón exclusivo nativo con <details name=\"...\"> accesible y buscable en página.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "531f280d133bd548de375e0427921c97e45702bf58e13366e422412dde738b2c",
+      "sha256": "142b28845f0c1d04485bb27261fbb5c1d95841a03ca1ed2c4b805c923f10334a",
       "endpoint": "/r/accordion.json",
       "target": "src/components/Accordion.astro"
     },
@@ -278,7 +278,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "51ddf452b27b5141a94a6f4458269475aef5ac9534918679e754aba316d540c9",
+      "sha256": "e3b6afdb15e04b0299a4139c31ed8a5e90757f9ed129c5f5afebee081930580e",
       "endpoint": "/r/popover.json",
       "target": "src/components/Popover.astro"
     },
@@ -302,7 +302,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "7f5fb9efcb66662eac32c0140b311cda721fcd5b4e9a3edf6177f9dd3566c456",
+      "sha256": "8d8ae5ab96f385eead759b1a5c0e895f9f9143f7024a6ed56f5bd410ae04dbc0",
       "endpoint": "/r/alert.json",
       "target": "src/components/Alert.astro"
     },
@@ -313,7 +313,7 @@
       "description": "Callout canónico compatible con Obsidian ([!dragon], [!scorch], [!terminal], [!tui], [!summary]).",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "99a3e2e0ccea9fe4e21b1807721ca08024aec514b27d08d584dce8d43358ad86",
+      "sha256": "d013714d791abc2cf6d85bb713e1339dfba8ce86034e110ee51ffcbf75f381b5",
       "endpoint": "/r/callout.json",
       "target": "src/components/Callout.astro"
     },
@@ -324,7 +324,7 @@
       "description": "Diálogo modal nativo <dialog closedby=\"any\"> con bloqueo de scroll de fondo.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "3ca3439d0d4cdef1568e4b7f5cc2225a4bb66ef48b5ddfe2bce93c93e5f336c7",
+      "sha256": "a951d51da96b037d5f4a4c7f5b3a9814f2d88f546e7d79363c81489b16a107c7",
       "endpoint": "/r/modal.json",
       "target": "src/components/Modal.astro"
     },
@@ -335,7 +335,7 @@
       "description": "Panel lateral deslizante nativo <dialog closedby=\"any\"> con posición izquierda o derecha.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "dfbf6c25ac3c90ac315ec8c0dc46a10bb54069f5f8cfd6ebb319303d7572ee35",
+      "sha256": "9cda38443d2769f3111b83d8a9349e18bbe39e25a94a6c5802ad84729e125bdc",
       "endpoint": "/r/drawer.json",
       "target": "src/components/Drawer.astro"
     },
@@ -346,7 +346,7 @@
       "description": "Motor global de notificaciones flotantes con síntesis de audio por severidad.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "92b278888f7cb71691959ab32fa051cf6fa283bea938b4b7d20edee03c16fb6d",
+      "sha256": "1f71abbe0518e1385d65f44d78894a9619557f53ba130ffc405d9cdd55ab2a9e",
       "endpoint": "/r/toast-container.json",
       "target": "src/components/ToastContainer.astro"
     },
@@ -359,7 +359,7 @@
         "kbd"
       ],
       "hidden": false,
-      "sha256": "4b9aa7da60476aa5e1fb84ef01aa82bbda03b78907f6d00ec089b7ad8257975f",
+      "sha256": "53fce32dbd40c4049ed65cad77a892b6041b189572f094a8f8af8e448888ed3c",
       "endpoint": "/r/command-palette.json",
       "target": "src/components/CommandPalette.astro"
     },
@@ -370,7 +370,7 @@
       "description": "Sistema modular de grillas Neo-Brutalistas (1x, 2x, 3x) con telemetría y cabeceras TUI.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "dc9d5133a68049024be195338890196c9825da9849da6e5649b0cdb4381c93e1",
+      "sha256": "fbe696bee12e4f752037a90fc7ea09501e20d1cc3a2c8c6f3aeb4aa1a8ca5dad",
       "endpoint": "/r/bento-grid.json",
       "target": "src/components/BentoGrid.astro"
     },
@@ -383,7 +383,7 @@
         "badge"
       ],
       "hidden": false,
-      "sha256": "e8db29c1941268ea693dc215fa14ab139acef80a06f7e85d27dcf9a7bdc0a0e8",
+      "sha256": "f36117c7d288b8e6c86622db864d641140e197fbfb0715b92585a190e8db1089",
       "endpoint": "/r/data-table.json",
       "target": "src/components/DataTable.astro"
     },
@@ -396,7 +396,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "a68f564daa55bd4000bc2050449f346b6fb433e694e96ad956c35e44ef59cab4",
+      "sha256": "43e77b8df8b545b77a8e3942c10ca16bf67f21904eba067ae3ee54f94a32ede1",
       "endpoint": "/r/code-block.json",
       "target": "src/components/CodeBlock.astro"
     },
@@ -420,7 +420,7 @@
       "description": "Consola interactiva en vivo con comandos (neofetch, status, dragon, cli, theme, clear).",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "346283df98d3ec08c1b6db0beead96dcd5845e9d64f93bed8dbf878728d212ba",
+      "sha256": "801672c4efdc0092d68d794c76531ef0f8741b58b1f32fbdb1d815a1b1e88b79",
       "endpoint": "/r/terminal-emulator.json",
       "target": "src/components/TerminalEmulator.astro"
     },
@@ -433,7 +433,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "1c6322126ed9b0268d4f7d770a074b8395fdf2860b5b391a90e6242ccb680e9a",
+      "sha256": "594c9868a78cd54a85b581a0f19cf8ff6077f784d81c713a1f9292e665905be2",
       "endpoint": "/r/component-preview.json",
       "target": "src/components/ComponentPreview.astro"
     },
@@ -448,7 +448,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "919e2e0ccf907c39c8b70ec5be6a379273e5c6e712bf503059edf32f28ca849d",
+      "sha256": "4940545fd11647d0f93ba8461af4bc75f37adb3cf563964648e35d8b45213aeb",
       "endpoint": "/r/theme-studio.json",
       "target": "src/components/ThemeStudio.astro"
     },
@@ -462,7 +462,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "dc3bbe32150475344b83d16a91866820850a178f04bedd63780ea1283aafbe6c",
+      "sha256": "ca995d0641a4670ddcfe21a2abae3fa8781aa8dcffb8d758a6261898ffd56c9d",
       "endpoint": "/r/ascii-generator.json",
       "target": "src/components/AsciiGenerator.astro"
     }

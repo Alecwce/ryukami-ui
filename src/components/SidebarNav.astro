@@ -69,12 +69,12 @@ const { activeSlug } = Astro.props;
         const items = REGISTRY_COMPONENTS.filter((c) => c.category === cat.id);
         const catColorClass =
           cat.id === '01_CORE_UI'
-            ? 'text-sky-700 dark:text-scorch-cyan'
+            ? 'text-scorch-cyan-text dark:text-scorch-cyan'
             : cat.id === '02_FORM_CONTROLS'
             ? 'text-scorch-gold-text dark:text-scorch-gold'
             : cat.id === '03_LAYOUT_AND_MODALS'
-            ? 'text-emerald-700 dark:text-emerald-400'
-            : 'text-purple-700 dark:text-purple-400';
+            ? 'text-scorch-gold-text dark:text-scorch-gold'
+            : 'text-scorch-crimson dark:text-scorch-crimson-light';
 
         return (
           <div class="space-y-1">

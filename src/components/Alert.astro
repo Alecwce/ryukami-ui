@@ -34,16 +34,16 @@ const styles = {
     accentText: 'text-scorch-gold-text dark:text-scorch-gold',
   },
   emerald: {
-    border: 'border-emerald-500',
-    tagBg: 'bg-emerald-500 text-black',
+    border: 'border-scorch-gold',
+    tagBg: 'bg-scorch-gold text-black',
     icon: '[OK]',
     label: 'OK // NOMINAL',
-    accentText: 'text-emerald-500',
+    accentText: 'text-scorch-gold-text dark:text-scorch-gold',
   },
 }[variant];
 ---
 
-<div class={`border-2 border-black dark:border-slate-700 bg-white dark:bg-slate-900 p-4 shadow-brutal rounded-none space-y-2 font-mono text-xs`}>
+<div class={`border-2 border-black dark:border-scorch-crimson bg-white dark:bg-slate-900 p-4 shadow-brutal rounded-none space-y-2 font-mono text-xs`}>
   <div class="flex items-center gap-2">
     <span class={`px-2 py-0.5 text-[10px] font-extrabold uppercase border border-black inline-flex items-center gap-1.5 ${styles.tagBg}`}>
       {variant === 'crimson' ? <Icon name="zap" class="w-3 h-3 shrink-0" /> : <span>{styles.icon}</span>}

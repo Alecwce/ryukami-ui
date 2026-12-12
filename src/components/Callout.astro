@@ -29,7 +29,7 @@ const themes = {
   scorch: {
     border: 'border-scorch-crimson',
     headerBg: 'bg-black dark:bg-scorch-crimson text-white',
-    bodyBg: 'bg-red-50/50 dark:bg-slate-900',
+    bodyBg: 'bg-scorch-crimson/5 dark:bg-slate-900',
     glyph: '◆',
     tag: '[!scorch]',
     badgeBg: 'bg-scorch-gold text-black border-black',
@@ -51,7 +51,7 @@ const themes = {
     badgeBg: 'bg-black text-scorch-gold border-black',
   },
   summary: {
-    border: 'border-black dark:border-slate-300',
+    border: 'border-black dark:border-scorch-crimson',
     headerBg: 'bg-slate-900 text-white dark:bg-slate-800',
     bodyBg: 'bg-slate-50 dark:bg-slate-900',
     glyph: '■',
@@ -103,7 +103,7 @@ const current = themes[type] || themes.dragon;
       aria-label={title}
     >
       <div
-        class={`px-3.5 py-2 font-extrabold uppercase flex items-center justify-between gap-2 border-b-2 border-black dark:border-slate-700 ${current.headerBg}`}
+        class={`px-3.5 py-2 font-extrabold uppercase flex items-center justify-between gap-2 border-b-2 border-black dark:border-slate-800 ${current.headerBg}`}
       >
         <div class="flex items-center gap-2 min-w-0">
           <span class="shrink-0 font-mono text-xs" aria-hidden="true">

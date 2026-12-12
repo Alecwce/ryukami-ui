@@ -23,7 +23,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 >
   <div class="space-y-12">
     <!-- Encabezado de Bloques -->
-    <section class="space-y-4 border-b-2 border-black dark:border-slate-700 pb-8 text-center md:text-left">
+    <section class="space-y-4 border-b-2 border-black dark:border-slate-800 pb-8 text-center md:text-left">
       <div class="flex items-center justify-center md:justify-start gap-2">
         <span class="w-3 h-3 bg-scorch-gold border border-black inline-block"></span>
         <span class="text-xs font-mono font-bold uppercase text-scorch-gold-text dark:text-scorch-gold">// 02_MODULAR_BLOCKS_LIBRARY</span>
@@ -79,7 +79,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
         {BLOCKS_DATA.map((block) => (
           <a
             href={`#${block.id}`}
-            class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 border border-black dark:border-slate-700 text-[10px] font-mono hover:bg-scorch-gold hover:text-black transition-colors"
+            class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 border border-black dark:border-scorch-crimson text-[10px] font-mono hover:bg-scorch-gold hover:text-black transition-colors"
           >
             #{block.id}
           </a>
@@ -91,7 +91,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
     <div id="blocks-container" class="space-y-16">
       <!-- BLOCK 1: HERO SECTION BLOCK -->
       <section id="hero" data-category="MARKETING" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-scorch-crimson">// BLOCK 01: HERO HEADER SECTION</span>
             <Badge variant="crimson">MARKETING</Badge>
@@ -113,9 +113,9 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 2: FEATURES MATRIX BLOCK -->
       <section id="features" data-category="MARKETING" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
-            <span class="font-extrabold text-emerald-700 dark:text-emerald-400">// BLOCK 02: FEATURES GRID MATRIX</span>
+            <span class="font-extrabold text-scorch-gold-text dark:text-scorch-gold">// BLOCK 02: FEATURES GRID MATRIX</span>
             <Badge variant="emerald">MARKETING</Badge>
           </div>
           <div class="flex items-center gap-2">
@@ -135,7 +135,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 3: CTA NEWSLETTER & TERMINAL BROADCAST -->
       <section id="cta" data-category="MARKETING" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-scorch-gold-text dark:text-scorch-gold">// BLOCK 03: CTA CONVERSIÓN &amp; NEWSLETTER</span>
             <Badge variant="gold">MARKETING</Badge>
@@ -157,9 +157,9 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 4: FAQ ACCORDION BLOCK -->
       <section id="faq" data-category="APPLICATION" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
-            <span class="font-extrabold text-sky-700 dark:text-scorch-cyan">// BLOCK 04: ACCORDION FAQ BLOCK</span>
+            <span class="font-extrabold text-scorch-cyan-text dark:text-scorch-cyan">// BLOCK 04: ACCORDION FAQ BLOCK</span>
             <Badge variant="cyan">APPLICATION</Badge>
           </div>
           <div class="flex items-center gap-2">
@@ -179,9 +179,9 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 5: AUTHENTICATION / LOGIN BLOCK -->
       <section id="login" data-category="APPLICATION" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
-            <span class="font-extrabold text-purple-700 dark:text-purple-400">// BLOCK 05: LOGIN / OPERATOR AUTH FORM</span>
+            <span class="font-extrabold text-scorch-crimson dark:text-scorch-crimson-light">// BLOCK 05: LOGIN / OPERATOR AUTH FORM</span>
             <Badge variant="gold">APPLICATION</Badge>
           </div>
           <div class="flex items-center gap-2">
@@ -201,7 +201,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 6: BENTO DASHBOARD BLOCK -->
       <section id="bento" data-category="APPLICATION" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-scorch-crimson">// BLOCK 06: BENTO DASHBOARD MATRIX</span>
             <Badge variant="crimson">APPLICATION</Badge>
@@ -263,9 +263,9 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 7: DATA TABLE CLUSTER -->
       <section id="table" data-category="APPLICATION" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
-            <span class="font-extrabold text-sky-700 dark:text-scorch-cyan">// BLOCK 07: TUI SERVICE REGISTRY TABLE</span>
+            <span class="font-extrabold text-scorch-cyan-text dark:text-scorch-cyan">// BLOCK 07: TUI SERVICE REGISTRY TABLE</span>
             <Badge variant="cyan">APPLICATION</Badge>
           </div>
           <div class="flex items-center gap-2">
@@ -299,9 +299,9 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 8: INTERACTIVE TUI TERMINAL -->
       <section id="shell" data-category="STUDIO" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
-            <span class="font-extrabold text-emerald-700 dark:text-emerald-400">// BLOCK 08: LIVE TUI 0xSCORCH_SHELL</span>
+            <span class="font-extrabold text-scorch-gold-text dark:text-scorch-gold">// BLOCK 08: LIVE TUI 0xSCORCH_SHELL</span>
             <Badge variant="emerald">STUDIO</Badge>
           </div>
           <div class="flex items-center gap-2">
@@ -321,7 +321,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 9: ASCII FORGE -->
       <section id="ascii" data-category="STUDIO" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-scorch-gold-text dark:text-scorch-gold">// BLOCK 09: 8-BIT ASCII FORGE ENGINE</span>
             <Badge variant="gold">STUDIO</Badge>
@@ -343,7 +343,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 10: 8-BIT RPG GAMING HUD -->
       <section id="gaming-hud" data-category="APPLICATION" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-scorch-gold-text dark:text-scorch-gold">// BLOCK 10: 8-BIT RPG GAMING HUD & TELEMETRY</span>
             <Badge variant="gold">APPLICATION</Badge>
@@ -365,7 +365,7 @@ import { BLOCKS_DATA } from '../data/blocks.ts';
 
       <!-- BLOCK 11: BRUTALIST FOOTER -->
       <section id="footer" data-category="MARKETING" class="block-card space-y-3 scroll-mt-28">
-        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-white/10 pb-2">
+        <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-xs border-b border-black/10 dark:border-slate-800 pb-2">
           <div class="flex items-center gap-2">
             <span class="font-extrabold text-slate-700 dark:text-slate-300">// BLOCK 11: NEO-BRUTALIST MULTI-COLUMN FOOTER</span>
             <Badge variant="cyan">MARKETING</Badge>

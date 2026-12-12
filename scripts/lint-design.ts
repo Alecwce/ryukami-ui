@@ -82,7 +82,7 @@ const LINE_RULES: Array<{
   },
   {
     id: 'DS-07',
-    severity: 'warn',
+    severity: 'error',
     pattern: /dark:border-(?:white|black|slate-(?:200|300|400|500|600|700))(?![\w-])/,
     message: 'Regla 2: en modo oscuro el borde estructural debe ser `dark:border-scorch-crimson` (slate-800/900/950 quedan para divisores internos).',
   },
@@ -95,7 +95,7 @@ const LINE_RULES: Array<{
   },
   {
     id: 'DS-08',
-    severity: 'warn',
+    severity: 'error',
     pattern: /\btext-(?:emerald|sky|purple|indigo|red|yellow)-\d{3}\b/,
     message: 'Color fuera de la paleta Scorch: usa tokens `scorch-crimson|cyan|gold` o `slate` neutro.',
   },

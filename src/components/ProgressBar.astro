@@ -34,11 +34,11 @@ const colorMap: Record<string, string> = {
   crimson: 'bg-scorch-crimson',
   cyan: 'bg-scorch-cyan',
   gold: 'bg-scorch-gold',
-  emerald: 'bg-emerald-500',
+  emerald: 'bg-scorch-gold',
   health: 'bg-scorch-crimson',
   mana: 'bg-scorch-cyan',
   xp: 'bg-scorch-gold',
-  stamina: 'bg-emerald-500',
+  stamina: 'bg-scorch-gold',
 };
 ---
 
@@ -72,7 +72,7 @@ const colorMap: Record<string, string> = {
 
   <!-- Barra Mecánica con Retícula Segmentada y Esquinas Opcionales -->
   <div
-    class={`w-full h-5 bg-slate-200 dark:bg-slate-950 border-2 border-black dark:border-slate-300 shadow-brutal-sm relative overflow-hidden p-0.5 ${pixelCorners ? 'pixel-corners' : ''}`}
+    class={`w-full h-5 bg-slate-200 dark:bg-slate-950 border-2 border-black dark:border-scorch-crimson shadow-brutal-sm relative overflow-hidden p-0.5 ${pixelCorners ? 'pixel-corners' : ''}`}
     role="progressbar"
     aria-label={label}
     aria-valuenow={pct}

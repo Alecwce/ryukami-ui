@@ -17,12 +17,13 @@ describe('[DS] Sistema de diseño Scorch v4.1', () => {
     assert.equal(errors.length, 0, `Infracciones de diseño:\n${detail}`);
   });
 
-  test('las reglas sin gradiente no crecen (ratchet de advertencias)', () => {
-    // Base actual: 161 advertencias DS-07/DS-08 (bordes estructurales en dark y
-    // colores fuera de paleta). El número solo puede bajar.
-    assert.ok(
-      warnings.length <= 161,
-      `Las advertencias de diseño crecieron a ${warnings.length} (máximo 161). Corrige las nuevas e actualiza el ratchet.`
+  test('sin advertencias de diseño (ratchet en 0)', () => {
+    // DS-07/DS-08 pasaron a error: bordes estructurales en dark y colores fuera
+    // de paleta bloquean la suite, por lo que no puede haber advertencias.
+    assert.equal(
+      warnings.length,
+      0,
+      `Quedan ${warnings.length} advertencia(s) de diseño. Corrige las clases señaladas por el lint.`
     );
   });
 

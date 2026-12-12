@@ -15,7 +15,7 @@ import { REGISTRY_COMPONENTS } from '../../data/registry';
 >
   <div class="space-y-10">
     <!-- Encabezado de la página -->
-    <div class="space-y-3 border-b-2 border-black dark:border-slate-700 pb-6">
+    <div class="space-y-3 border-b-2 border-black dark:border-slate-800 pb-6">
       <div class="flex items-center gap-2">
         <span class="w-3 h-3 bg-scorch-crimson border border-black inline-block"></span>
         <span class="text-xs font-mono font-bold uppercase text-scorch-crimson">// 00_GETTING_STARTED</span>
@@ -32,20 +32,20 @@ import { REGISTRY_COMPONENTS } from '../../data/registry';
     <section class="space-y-4">
       <h2 class="font-pixel text-sm uppercase text-slate-900 dark:text-white">// FILOSOFÍA DE DISEÑO (SCORCH v4.1)</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono">
-        <div class="p-4 border-2 border-black dark:border-slate-700 bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
+        <div class="p-4 border-2 border-black dark:border-scorch-crimson bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
           <span class="text-scorch-crimson font-extrabold text-[11px] block">01 // CERO BORDES REDONDEADOS</span>
           <p class="text-slate-600 dark:text-muted">Esquinas rectas <code>border-radius: 0px</code> y bordes sólidos de 2px en todos los componentes.</p>
         </div>
-        <div class="p-4 border-2 border-black dark:border-slate-700 bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
+        <div class="p-4 border-2 border-black dark:border-scorch-crimson bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
           <span class="text-scorch-gold-text dark:text-scorch-gold font-extrabold text-[11px] block">02 // SOMBRAS DURAS ABAJO-IZQUIERDA</span>
           <p class="text-slate-600 dark:text-muted">Desplazamiento <code>-4px 4px 0px 0px</code> sin desenfoque (blur 0) para emular interfaces CRT táctiles.</p>
         </div>
-        <div class="p-4 border-2 border-black dark:border-slate-700 bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
-          <span class="text-sky-700 dark:text-scorch-cyan font-extrabold text-[11px] block">03 // CONTROLES GEOMÉTRICOS</span>
+        <div class="p-4 border-2 border-black dark:border-scorch-crimson bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
+          <span class="text-scorch-cyan-text dark:text-scorch-cyan font-extrabold text-[11px] block">03 // CONTROLES GEOMÉTRICOS</span>
           <p class="text-slate-600 dark:text-muted">Cajas exactas de 20x20px <code>[ - ][ □ ][ × ]</code> con vectores CSS/SVG centrados al píxel.</p>
         </div>
-        <div class="p-4 border-2 border-black dark:border-slate-700 bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
-          <span class="text-emerald-700 dark:text-emerald-400 font-extrabold text-[11px] block">04 // FÍSICA MECÁNICA ACELERADA POR GPU</span>
+        <div class="p-4 border-2 border-black dark:border-scorch-crimson bg-white dark:bg-slate-900 shadow-brutal space-y-1.5">
+          <span class="text-scorch-gold-text dark:text-scorch-gold font-extrabold text-[11px] block">04 // FÍSICA MECÁNICA ACELERADA POR GPU</span>
           <p class="text-slate-600 dark:text-muted">Transiciones exclusivas en <code>transform 75ms</code> con síntesis de sonido procedural Web Audio API.</p>
         </div>
       </div>
@@ -76,7 +76,7 @@ import { REGISTRY_COMPONENTS } from '../../data/registry';
         {REGISTRY_COMPONENTS.slice(0, 12).map((comp) => (
           <a
             href={`/docs/components/${comp.slug}`}
-            class="p-3 border-2 border-black dark:border-slate-700 bg-white dark:bg-slate-900 shadow-brutal-sm hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-colors flex items-center justify-between"
+            class="p-3 border-2 border-black dark:border-scorch-crimson bg-white dark:bg-slate-900 shadow-brutal-sm hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black transition-colors flex items-center justify-between"
           >
             <span class="font-bold truncate">&gt; {comp.title}</span>
             <span class="text-[10px] opacity-60 shrink-0">{comp.category.split('_')[0]}</span>
@@ -86,7 +86,7 @@ import { REGISTRY_COMPONENTS } from '../../data/registry';
     </section>
 
     <!-- Siguientes pasos -->
-    <div class="flex justify-between items-center pt-6 border-t-2 border-black dark:border-slate-700 font-mono text-xs">
+    <div class="flex justify-between items-center pt-6 border-t-2 border-black dark:border-slate-800 font-mono text-xs">
       <div></div>
       <a
         href="/docs/cli"

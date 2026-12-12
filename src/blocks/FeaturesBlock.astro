@@ -52,9 +52,9 @@ const {
 ---
 
 <div class={`space-y-4 font-mono text-xs ${className}`}>
-  <div class="flex items-center justify-between border-b-2 border-black dark:border-slate-700 pb-3">
+  <div class="flex items-center justify-between border-b-2 border-black dark:border-slate-800 pb-3">
     <div class="flex items-center gap-2">
-      <span class="w-2.5 h-2.5 bg-emerald-500 border border-black inline-block"></span>
+      <span class="w-2.5 h-2.5 bg-scorch-gold border border-black inline-block"></span>
       <Badge variant="emerald">FEATURE_MATRIX</Badge>
     </div>
     <span class="text-[10px] text-muted font-bold">{features.length} FEATURES</span>
@@ -66,7 +66,7 @@ const {
 
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
     {features.map((f) => (
-      <div class="tui-window p-4 bg-white dark:bg-slate-900 border-2 border-black dark:border-slate-700 shadow-brutal space-y-3 flex flex-col justify-between">
+      <div class="tui-window p-4 bg-white dark:bg-slate-900 border-2 border-black dark:border-scorch-crimson shadow-brutal space-y-3 flex flex-col justify-between">
         <div class="space-y-2">
           <div class="flex items-center justify-between">
             <span class="text-xs font-mono font-bold">{f.glyph}</span>

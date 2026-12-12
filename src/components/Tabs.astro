@@ -18,7 +18,7 @@ const groupId = `scorch-tabs-${Math.random().toString(36).substring(2, 8)}`;
 
 <div class="tui-window overflow-hidden font-mono text-xs" data-scorch-tabs id={groupId}>
   <!-- Cabecera de Pestañas -->
-  <div class="bg-black text-white border-b-2 border-black dark:border-slate-700 px-3 pt-2 flex flex-wrap items-center justify-between gap-2">
+  <div class="bg-black text-white border-b-2 border-black dark:border-slate-800 px-3 pt-2 flex flex-wrap items-center justify-between gap-2">
     <div class="flex flex-wrap gap-1" role="tablist" aria-label={title}>
       {tabs.map((tab, idx) => (
         <button
@@ -60,7 +60,7 @@ const groupId = `scorch-tabs-${Math.random().toString(36).substring(2, 8)}`;
           {tab.content}
         </p>
         {tab.code && (
-          <pre class="p-3 bg-slate-950 text-scorch-cyan border-2 border-black dark:border-slate-700 overflow-x-auto text-xs"><code>{tab.code}</code></pre>
+          <pre class="p-3 bg-slate-950 text-scorch-cyan border-2 border-black dark:border-scorch-crimson overflow-x-auto text-xs"><code>{tab.code}</code></pre>
         )}
       </div>
     ))}

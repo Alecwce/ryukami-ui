@@ -36,9 +36,9 @@
         freq: 880,
       },
       emerald: {
-        headerBg: 'bg-emerald-400 text-black',
-        border: 'border-emerald-400',
-        bar: 'bg-emerald-400',
+        headerBg: 'bg-scorch-gold text-black',
+        border: 'border-scorch-gold',
+        bar: 'bg-scorch-gold',
         icon: '[OK]',
         freq: 1040,
       },
@@ -54,12 +54,12 @@
     toast.setAttribute('role', 'status');
     toast.setAttribute('aria-atomic', 'true');
     toast.className =
-      'pointer-events-auto bg-white dark:bg-slate-900 border-2 border-black dark:border-slate-200 shadow-brutal rounded-none overflow-hidden transition-[transform,opacity] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] translate-y-2 opacity-0';
+      'pointer-events-auto bg-white dark:bg-slate-900 border-2 border-black dark:border-scorch-crimson shadow-brutal rounded-none overflow-hidden transition-[transform,opacity] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] translate-y-2 opacity-0';
 
     const timestamp = new Date().toLocaleTimeString('es-PE', { hour12: false });
 
     toast.innerHTML = `
-      <div class="px-3 py-1.5 border-b-2 border-black dark:border-slate-700 flex justify-between items-center text-[11px] font-extrabold uppercase ${style.headerBg}">
+      <div class="px-3 py-1.5 border-b-2 border-black dark:border-slate-800 flex justify-between items-center text-[11px] font-extrabold uppercase ${style.headerBg}">
         <span class="flex items-center gap-1.5">
           <span>${style.icon}</span>
           <span>${title}</span>
