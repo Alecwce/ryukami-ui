@@ -47,6 +47,7 @@
     "ship": "git push origin main",
     "astro": "astro",
     "lint:design": "node scripts/lint-design.ts",
+    "lint:js": "oxlint bin scripts tests e2e src playwright.config.ts --deny-warnings",
     "typecheck": "astro sync && tsc --noEmit --runExternalCode"
   },
   "dependencies": {
@@ -57,6 +58,8 @@
   },
   "devDependencies": {
     "@astrojs/ts-content-mapper": "0.2.1",
-    "@playwright/test": "1.66.0"
+    "@playwright/test": "1.66.0",
+    "oxlint": "1.97.0",
+    "pa11y-ci": "5.0.0"
   }
 }

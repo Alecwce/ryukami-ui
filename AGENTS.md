@@ -10,6 +10,7 @@ Guía directa para agentes de IA que editen o amplíen este repositorio.
   - `pnpm build` — Regenera `public/r/*.json`, compila `dist/`, genera `sitemap.xml` y `_headers` con la CSP en modo bloqueo (hashes de scripts inline)
   - `pnpm registry:build` — Ejecuta `scripts/build-registry.ts` para actualizar los endpoints JSON del CLI (`35` módulos + `styles.json` + `tokens.json`)
   - `pnpm lint:design` — Gate del sistema de diseño (reglas de este documento hechas código)
+  - `pnpm lint:js` — Oxlint sobre JS/TS (`bin/`, `scripts/`, `tests/`, `e2e/`, `src/`) con `--deny-warnings`; estándar de Astro (`src/env.d.ts`) exento por config
   - `pnpm typecheck` — `astro sync && tsc --noEmit --runExternalCode` sobre `src/` (`.ts` y `.astro` vía `@astrojs/ts-content-mapper`, requiere TypeScript 7.1+; fijado `7.1.1-rc` experimental). El `sync` previo es obligatorio en checkouts limpios para generar `.astro/types.d.ts`
   - `pnpm test` — Ejecuta la suite nativa `node:test` (`tests/*.test.ts`: seguridad, registro/E2E, MCP, CLI y diseño)
 - `pnpm test:e2e` — Suite Playwright (`e2e/*.spec.ts`) contra el build real: tabs de ComponentPreview, paleta Ctrl+K, toggle de tema y diálogos. En CI usa el Chromium bundled; en local puedes reusar tu Chrome con `PLAYWRIGHT_USE_CHROME_CHANNEL=1 pnpm test:e2e`

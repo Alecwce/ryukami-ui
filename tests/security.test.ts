@@ -14,7 +14,6 @@ import {
 // Validadores extraídos de ThemeStudio.astro para validación de CSS Injection
 const COLOR_REGEX = /^#[0-9a-fA-F]{3,8}$/;
 const OFFSET_REGEX = /^-?\d+px$/;
-const DITHER_REGEX = /^\d+px$/;
 
 describe('[SEC-01] Ryukami-UI Supply Chain & Path Traversal Prevention', () => {
   const dummyTarget = '/app/workspace/my-project';
