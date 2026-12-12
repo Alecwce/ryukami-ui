@@ -20,6 +20,7 @@ Thumbs.db
 
 # Local Lighthouse temp reports
 lighthouse-report.*
+.lighthouseci/
 
 # Playwright artifacts
 .playwright-cli/

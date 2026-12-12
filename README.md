@@ -11,7 +11,7 @@
 <p>
   <a href="https://github.com/Alecwce/ryukami-ui/actions"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Alecwce/ryukami-ui/ci.yml?branch=main&label=CI&color=D62436"></a>
   <a href="https://github.com/Alecwce/ryukami-ui/releases"><img alt="Version" src="https://img.shields.io/badge/version-v2.4.0-101414.svg?color=D62436"></a>
-  <a href="https://ryukami-ui.pages.dev"><img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse-96%20%7C%20100%20%7C%20100%20%7C%20100-34D399.svg"></a>
+  <a href="https://ryukami-ui.pages.dev"><img alt="Lighthouse CI (mobile)" src="https://img.shields.io/badge/Lighthouse%20CI%20mobile%20min-85%7C93%7C100%7C100-34D399.svg?color=D62436"></a>
   <a href="https://www.npmjs.com/package/ryukami-ui"><img alt="NPM CLI" src="https://img.shields.io/badge/cli-npx%20ryukami--ui-4DA3FF.svg"></a>
   <a href="./LICENSE"><img alt="Licencia" src="https://img.shields.io/badge/licencia-MIT-F4D35E.svg"></a>
 </p>
