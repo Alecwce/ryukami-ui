@@ -104,7 +104,9 @@ Limitación conocida: los `.astro` **no** se validan (haría falta `@astrojs/che
 | **Bug de markup destapado por el mapper** | `ComponentPreview.astro` tenía 2 `</div>` sobrantes (17 aperturas / 19 cierres): Astro descartaba el panel PROPS completo en el HTML compilado. Corregido; el panel vuelve a renderizarse dentro de `.tui-window` |
 | **Errores de tipos reales corregidos** | Usos `variant="emerald"` en `Badge`/`BentoGrid` inexistentes en sus uniones (→ `gold`), props inexistentes en `Skeleton`/`StatCard`, `description` ausente en `BentoItem`, `type` de `Input` acotado a la unión HTML, parámetro implícito en `lineNumbers` |
 
-Pendiente tras esta fase: retirar el pin RC de TypeScript cuando TS 7.1 estable exista, Lighthouse CI con badge reproducible y manifiesto del registro firmado (sin claves en el repo).
+Pendiente tras esta fase: retirar el pin RC de TypeScript cuando TS 7.1 estable exista e integrar la verificación de la firma en el CLI.
+
+Lighthouse CI y firma del registro se implementaron a continuación: workflow `lighthouse.yml` (mobile, a11y ≥ 0.90 como error; badge del README corregido a los mínimos medidos) y workflow `sign-registry.yml` con firma keyless de Sigstore/cosign sobre `public/r/registry.json` (sin claves privadas en el repo; firma y bundle como artefactos de cada run).
 
 ---
 

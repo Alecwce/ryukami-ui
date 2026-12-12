@@ -1,0 +1,68 @@
+name: 🐉 Sign Registry // Sigstore Keyless
+
+# Firma el manifiesto del registro (public/r/registry.json) con Sigstore
+# keyless: no hay claves privadas que custodiar. La identidad del certificado
+# es este workflow de GitHub Actions y cada firma queda en el log de
+# transparencia de Rekor. Verificacion manual:
+#   cosign verify-blob --bundle registry.json.bundle \
+#     --certificate-identity-regexp 'https://github.com/Alecwce/ryukami-ui/.*' \
+#     --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+#     registry.json
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  sign:
+    name: Sign registry.json (cosign keyless)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build registry
+        run: pnpm run registry:build
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@v3
+
+      - name: Sign registry.json (keyless, Sigstore transparency log)
+        run: |
+          cosign sign-blob --yes public/r/registry.json \
+            --output-signature registry.json.sig \
+            --bundle registry.json.bundle
+
+      - name: Upload signed registry
+        uses: actions/upload-artifact@v4
+        with:
+          name: signed-registry-${{ github.sha }}
+          path: |
+            public/r/registry.json
+            registry.json.sig
+            registry.json.bundle
+          retention-days: 90
