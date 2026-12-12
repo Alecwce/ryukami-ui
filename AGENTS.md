@@ -14,6 +14,7 @@ Guía directa para agentes de IA que editen o amplíen este repositorio.
   - `pnpm typecheck` — `astro sync && tsc --noEmit --runExternalCode` sobre `src/` (`.ts` y `.astro` vía `@astrojs/ts-content-mapper`, requiere TypeScript 7.1+; fijado `7.1.1-rc` experimental). El `sync` previo es obligatorio en checkouts limpios para generar `.astro/types.d.ts`
   - `pnpm test` — Ejecuta la suite nativa `node:test` (`tests/*.test.ts`: seguridad, registro/E2E, MCP, CLI y diseño)
 - `pnpm test:e2e` — Suite Playwright (`e2e/*.spec.ts`) contra el build real: tabs de ComponentPreview, paleta Ctrl+K, toggle de tema y diálogos. En CI usa el Chromium bundled; en local puedes reusar tu Chrome con `PLAYWRIGHT_USE_CHROME_CHANNEL=1 pnpm test:e2e`
+- `pnpm test:a11y` — Auditoría profunda WCAG2AA con Pa11y-CI (axe + htmlcs, `.pa11yci.cjs`) sobre el build: levanta `dist/` en `:4322`, audita 7 rutas y apaga el servidor. Requiere `pnpm build` previo
   - `pnpm preview --port 4321 --host` — Servidor de producción local
 - **Comandos del CLI (`bin/ryukami-ui.mjs` / `ryukami-ui` v2.4.1):**
   - `ryukami-ui list` — Lista los **35 componentes** del registro

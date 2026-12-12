@@ -48,6 +48,7 @@
     "astro": "astro",
     "lint:design": "node scripts/lint-design.ts",
     "lint:js": "oxlint bin scripts tests e2e src playwright.config.ts --deny-warnings",
+    "test:a11y": "node scripts/run-pa11y.mjs",
     "typecheck": "astro sync && tsc --noEmit --runExternalCode"
   },
   "dependencies": {

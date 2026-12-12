@@ -28,21 +28,21 @@
     "src/components/Popover.astro": "e3b6afdb15e04b0299a4139c31ed8a5e90757f9ed129c5f5afebee081930580e",
     "src/components/Icon.astro": "5fa8ef5f5e461bdb8e33f52de0ea87bba8d466f9651e2190c35f43316c85ff26",
     "src/components/Alert.astro": "8d8ae5ab96f385eead759b1a5c0e895f9f9143f7024a6ed56f5bd410ae04dbc0",
-    "src/components/Callout.astro": "d013714d791abc2cf6d85bb713e1339dfba8ce86034e110ee51ffcbf75f381b5",
+    "src/components/Callout.astro": "000bafd6f44024f4af6de79eddba8f2f0001aa86dceae2ab458e2d06c1947052",
     "src/components/Modal.astro": "a951d51da96b037d5f4a4c7f5b3a9814f2d88f546e7d79363c81489b16a107c7",
     "src/components/Drawer.astro": "9cda38443d2769f3111b83d8a9349e18bbe39e25a94a6c5802ad84729e125bdc",
     "src/components/ToastContainer.astro": "1f71abbe0518e1385d65f44d78894a9619557f53ba130ffc405d9cdd55ab2a9e",
-    "src/components/CommandPalette.astro": "863475c82f5cc573790745fa2522c4576755121b75112604f06ac901d895ab33",
+    "src/components/CommandPalette.astro": "bc56a0df0ac3ce919ab40a555cc807a5eca71b90051fdc75225a5427c38773ff",
     "src/data/registry.ts": "68f6424af5fcee534c130bf810f3bd80ec935bed2188538b9087a5b825b4465c",
     "src/data/blocks.ts": "54c313473d5219e6db7a48a255d60f77f49a839ea7d9438edf96fe34fce5e37a",
     "src/data/component-props.ts": "35bf51c4dfacdbb9a75be9e8841742ea8428b74493425fa0c341b9dbe0a7e15c",
     "src/data/component-snippets.ts": "2ef7e103943776e97e94c532caf1962e6fd9402fc5dc1c07860cd2a1c2ba2b83",
     "src/components/BentoGrid.astro": "fbe696bee12e4f752037a90fc7ea09501e20d1cc3a2c8c6f3aeb4aa1a8ca5dad",
-    "src/components/DataTable.astro": "f36117c7d288b8e6c86622db864d641140e197fbfb0715b92585a190e8db1089",
-    "src/components/CodeBlock.astro": "43e77b8df8b545b77a8e3942c10ca16bf67f21904eba067ae3ee54f94a32ede1",
-    "src/components/AudioSynth.astro": "19dbc772f25deaad6e5404a57876aac22bc6453867b6c80d4799696846210820",
+    "src/components/DataTable.astro": "e0f06454a5b0fa44bdc4c60c7e2195e0b9f9242e84186f213b9326f6070f652b",
+    "src/components/CodeBlock.astro": "4daa4651155a6c79a70c036d4359d525a5ee7e02ce74662429185487c9b9bd8b",
+    "src/components/AudioSynth.astro": "dce50def5c1439942df3e45b4fcbd68c72c9e5494ecb6d4b923a3d0cadd71642",
     "src/components/TerminalEmulator.astro": "78c1b554782f4023440dcab57fb2afb01b9b930062da89d873a3596bb0811b85",
-    "src/components/ComponentPreview.astro": "1d2f8ff6599bd4bea291c795bfbd251160b0f67b339e7bd168f72db94dbfa5c5",
+    "src/components/ComponentPreview.astro": "9753793ece6809244ab8261595ef8e9cd437d92be3291657056352ecb584062b",
     "src/data/multi-framework.ts": "58bf2f290455a4b067774024f7df3420198b91d83d9a4599d67b56d46603b58d",
     "src/components/ThemeStudio.astro": "4940545fd11647d0f93ba8461af4bc75f37adb3cf563964648e35d8b45213aeb",
     "src/components/AsciiGenerator.astro": "ca995d0641a4670ddcfe21a2abae3fa8781aa8dcffb8d758a6261898ffd56c9d",
@@ -313,7 +313,7 @@
       "description": "Callout canónico compatible con Obsidian ([!dragon], [!scorch], [!terminal], [!tui], [!summary]).",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "d013714d791abc2cf6d85bb713e1339dfba8ce86034e110ee51ffcbf75f381b5",
+      "sha256": "000bafd6f44024f4af6de79eddba8f2f0001aa86dceae2ab458e2d06c1947052",
       "endpoint": "/r/callout.json",
       "target": "src/components/Callout.astro"
     },
@@ -359,7 +359,7 @@
         "kbd"
       ],
       "hidden": false,
-      "sha256": "863475c82f5cc573790745fa2522c4576755121b75112604f06ac901d895ab33",
+      "sha256": "bc56a0df0ac3ce919ab40a555cc807a5eca71b90051fdc75225a5427c38773ff",
       "endpoint": "/r/command-palette.json",
       "target": "src/components/CommandPalette.astro"
     },
@@ -383,7 +383,7 @@
         "badge"
       ],
       "hidden": false,
-      "sha256": "f36117c7d288b8e6c86622db864d641140e197fbfb0715b92585a190e8db1089",
+      "sha256": "e0f06454a5b0fa44bdc4c60c7e2195e0b9f9242e84186f213b9326f6070f652b",
       "endpoint": "/r/data-table.json",
       "target": "src/components/DataTable.astro"
     },
@@ -396,7 +396,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "43e77b8df8b545b77a8e3942c10ca16bf67f21904eba067ae3ee54f94a32ede1",
+      "sha256": "4daa4651155a6c79a70c036d4359d525a5ee7e02ce74662429185487c9b9bd8b",
       "endpoint": "/r/code-block.json",
       "target": "src/components/CodeBlock.astro"
     },
@@ -409,7 +409,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "19dbc772f25deaad6e5404a57876aac22bc6453867b6c80d4799696846210820",
+      "sha256": "dce50def5c1439942df3e45b4fcbd68c72c9e5494ecb6d4b923a3d0cadd71642",
       "endpoint": "/r/audio-synth.json",
       "target": "src/components/AudioSynth.astro"
     },
@@ -433,7 +433,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "1d2f8ff6599bd4bea291c795bfbd251160b0f67b339e7bd168f72db94dbfa5c5",
+      "sha256": "9753793ece6809244ab8261595ef8e9cd437d92be3291657056352ecb584062b",
       "endpoint": "/r/component-preview.json",
       "target": "src/components/ComponentPreview.astro"
     },

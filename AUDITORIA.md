@@ -110,6 +110,8 @@ Lighthouse CI y firma del registro se implementaron a continuación: workflow `l
 
 Suite E2E con Playwright (`e2e/smoke.spec.ts`, workflow `e2e.yml`): navegador real contra el build — tabs PREVIEW/CODE/PROPS de ComponentPreview (habría cazado el bug de markup de Fase 6), paleta Ctrl+K con filtro y Escape, toggle de tema y modal de documentación. Sirve `dist/` con `scripts/serve-dist.mjs` porque `astro preview` se demoniza en Astro 7 y Playwright lo interpreta como servidor muerto.
 
+Accesibilidad profunda con Pa11y-CI (`.pa11yci.cjs`, workflow `a11y.yml`): primera medición con axe + htmlcs = **269 errores**, 95 % de contraste por causas sistémicas ya corregidas (gutter del CodeBlock a 3.34:1, `$` carmesí sobre fondos oscuros, chips con opacidad, labels de HUD en claro). Los textos sobre el fondo con patrón dither caen en `needsFurtherReview` de axe (fondo no sólido computable; contraste verificado ≥ 9:1 en Chrome real), por lo que se capan a *warning* con `levelCapWhenNeedsReview` — las violaciones confirmadas siguen bloqueando con threshold 0. Resultado tras correcciones: **7/7 rutas, 0 errores**. Extra: Oxlint (`pnpm lint:js`, `--deny-warnings`) en CI, con 3 hallazgos corregidos (import/regex muertos y exención justificada del `env.d.ts` estándar de Astro).
+
 ---
 
 ## 1. Lo que está bien (verificado, no asumido)
