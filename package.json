@@ -46,7 +46,7 @@
     "ship": "git push origin main",
     "astro": "astro",
     "lint:design": "node scripts/lint-design.ts",
-    "typecheck": "tsc --noEmit --runExternalCode"
+    "typecheck": "astro sync && tsc --noEmit --runExternalCode"
   },
   "dependencies": {
     "@tailwindcss/vite": "4.3.3",
