@@ -48,11 +48,6 @@
     "lint:design": "node scripts/lint-design.ts",
     "typecheck": "tsc --noEmit"
   },
-  "pnpm": {
-    "overrides": {
-      "css-what": "^8.1.0"
-    }
-  },
   "dependencies": {
     "@tailwindcss/vite": "4.3.3",
     "astro": "7.4.14",
