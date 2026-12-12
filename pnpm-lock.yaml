@@ -36,6 +36,9 @@ importers:
       pa11y-ci:
         specifier: 5.0.0
         version: 5.0.0
+      puppeteer:
+        specifier: 25.19.0
+        version: 25.19.0
 
 packages:
 

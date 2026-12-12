@@ -61,6 +61,7 @@
     "@astrojs/ts-content-mapper": "0.2.1",
     "@playwright/test": "1.66.0",
     "oxlint": "1.97.0",
-    "pa11y-ci": "5.0.0"
+    "pa11y-ci": "5.0.0",
+    "puppeteer": "25.19.0"
   }
 }
