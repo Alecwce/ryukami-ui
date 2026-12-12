@@ -12,7 +12,7 @@ export interface ThemePreset {
   name: string;
   edition: string;
   tag: string;
-  badgeVariant: 'crimson' | 'emerald' | 'gold' | 'cyan';
+  badgeVariant: 'crimson' | 'gold' | 'cyan';
   description: string;
   contrast: string;
   colors: ThemeColors;
@@ -41,7 +41,7 @@ export const THEME_PRESETS: ThemePreset[] = [
     name: 'Phosphor CRT',
     edition: 'Matrix Emerald // Phosphor 525',
     tag: 'CRT RETRO',
-    badgeVariant: 'emerald',
+    badgeVariant: 'gold',
     description: 'Emulacion de fosforo P1 verde clasico de monitores VT100 y consolas mainframe IBM.',
     contrast: '5.12:1 (WCAG AA)',
     colors: {

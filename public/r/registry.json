@@ -12,9 +12,9 @@
     "src/components/ProgressBar.astro": "b5a36e7ef84485abec7f82cce025105aba2fa05944b47a5d3732189bc8172ee8",
     "src/components/Avatar.astro": "a0e52982ebe2bd5134119d03faf367496eb3aa047a714e763e42457582e348db",
     "src/components/Skeleton.astro": "ad0c5f4f3fadb52cec8bd61b5b9c848861694ae9278022fa4a20062fd5d24702",
-    "src/components/StatCard.astro": "8f14952a0fb012032206067c607c7b98818405a0cbc8d93a3cbe3902617ae3d0",
+    "src/components/StatCard.astro": "352984d78d6058c7d2fa5a00c1f02b9a1cd8088838aeb89b270314c4068e3366",
     "src/components/Tooltip.astro": "f8d66632b2d0a9a4b652928865eee9d197f65001bb6fbf0e0cd4f3869f7a1d9e",
-    "src/components/Input.astro": "056ddc8f39ee9c352c049435a8170968b8901eacaef40fad7831c08f2f3e0382",
+    "src/components/Input.astro": "298f01dc62b09a144cac77aeeb8c7503428f0ad96c2ebd865199fd01014045a4",
     "src/components/Textarea.astro": "a50523f77b143dcc62f986a87986df70aa4b184feba8d5d674f35401fff4ec6e",
     "src/components/Select.astro": "ab9b6b8185f7ab1f0aaf0c16355ab88ede63567ed1818de4ac43fe04ea4075cd",
     "src/components/Slider.astro": "5563ab698d41dd2f4fc190a941a8d793403d2b3f2e4a4b2ae759a085368d6d3b",
@@ -42,7 +42,7 @@
     "src/components/CodeBlock.astro": "43e77b8df8b545b77a8e3942c10ca16bf67f21904eba067ae3ee54f94a32ede1",
     "src/components/AudioSynth.astro": "19dbc772f25deaad6e5404a57876aac22bc6453867b6c80d4799696846210820",
     "src/components/TerminalEmulator.astro": "801672c4efdc0092d68d794c76531ef0f8741b58b1f32fbdb1d815a1b1e88b79",
-    "src/components/ComponentPreview.astro": "594c9868a78cd54a85b581a0f19cf8ff6077f784d81c713a1f9292e665905be2",
+    "src/components/ComponentPreview.astro": "1d2f8ff6599bd4bea291c795bfbd251160b0f67b339e7bd168f72db94dbfa5c5",
     "src/data/multi-framework.ts": "58bf2f290455a4b067774024f7df3420198b91d83d9a4599d67b56d46603b58d",
     "src/components/ThemeStudio.astro": "4940545fd11647d0f93ba8461af4bc75f37adb3cf563964648e35d8b45213aeb",
     "src/components/AsciiGenerator.astro": "ca995d0641a4670ddcfe21a2abae3fa8781aa8dcffb8d758a6261898ffd56c9d",
@@ -133,7 +133,7 @@
       "description": "Tarjeta de métrica KPI con delta porcentual (▲/▼) y sparkline ASCII [▁▂▃▅▆▇█].",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "8f14952a0fb012032206067c607c7b98818405a0cbc8d93a3cbe3902617ae3d0",
+      "sha256": "352984d78d6058c7d2fa5a00c1f02b9a1cd8088838aeb89b270314c4068e3366",
       "endpoint": "/r/stat-card.json",
       "target": "src/components/StatCard.astro"
     },
@@ -155,7 +155,7 @@
       "description": "Campo de entrada brutalista con prefijo de terminal ($ / tcp://), hints y validación.",
       "registryDependencies": [],
       "hidden": false,
-      "sha256": "056ddc8f39ee9c352c049435a8170968b8901eacaef40fad7831c08f2f3e0382",
+      "sha256": "298f01dc62b09a144cac77aeeb8c7503428f0ad96c2ebd865199fd01014045a4",
       "endpoint": "/r/input.json",
       "target": "src/components/Input.astro"
     },
@@ -433,7 +433,7 @@
         "icon"
       ],
       "hidden": false,
-      "sha256": "594c9868a78cd54a85b581a0f19cf8ff6077f784d81c713a1f9292e665905be2",
+      "sha256": "1d2f8ff6599bd4bea291c795bfbd251160b0f67b339e7bd168f72db94dbfa5c5",
       "endpoint": "/r/component-preview.json",
       "target": "src/components/ComponentPreview.astro"
     },

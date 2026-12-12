@@ -46,12 +46,15 @@
     "ship": "git push origin main",
     "astro": "astro",
     "lint:design": "node scripts/lint-design.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit --runExternalCode"
   },
   "dependencies": {
     "@tailwindcss/vite": "4.3.3",
     "astro": "7.4.14",
     "tailwindcss": "4.3.3",
-    "typescript": "7.0.2"
+    "typescript": "7.1.1-rc"
+  },
+  "devDependencies": {
+    "@astrojs/ts-content-mapper": "0.2.1"
   }
 }

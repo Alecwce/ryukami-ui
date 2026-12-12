@@ -95,6 +95,17 @@ Pendiente de Fase 2 (justificado): **CSP estricta** (requiere eliminar los 25 `o
 
 Limitación conocida: los `.astro` **no** se validan (haría falta `@astrojs/check`, que no se pudo instalar en este entorno porque el store de pnpm es de solo lectura). La convención `export interface Props` sí está cubierta por el lint (DS-06), aunque de forma estructural, no semántica.
 
+## Estado de correcciones — Fase 6 (lint a cero y typecheck de `.astro`)
+
+| Cambio | Detalle |
+| :--- | :--- |
+| **Lint DS-07/DS-08 a cero** | Las 161 advertencias se eliminaron por clasificación: bordes estructurales → `dark:border-scorch-crimson`, divisores → `dark:border-slate-800`, familias emerald/sky/purple → gold/cyan/crimson. Nuevos tokens AA `scorch-cyan-text` (5.17:1) y `scorch-crimson-light` (7.33:1). DS-07/DS-08 pasan a **error**; ratchet del test en 0 |
+| **Typecheck de `.astro`** | `@astrojs/check` no soporta TS 7; se adopta `@astrojs/ts-content-mapper` + TypeScript `7.1.1-rc` (experimental, aún sin estable 7.1). `pnpm typecheck` = `tsc --noEmit --runExternalCode` cubre `.ts` **y** `.astro` |
+| **Bug de markup destapado por el mapper** | `ComponentPreview.astro` tenía 2 `</div>` sobrantes (17 aperturas / 19 cierres): Astro descartaba el panel PROPS completo en el HTML compilado. Corregido; el panel vuelve a renderizarse dentro de `.tui-window` |
+| **Errores de tipos reales corregidos** | Usos `variant="emerald"` en `Badge`/`BentoGrid` inexistentes en sus uniones (→ `gold`), props inexistentes en `Skeleton`/`StatCard`, `description` ausente en `BentoItem`, `type` de `Input` acotado a la unión HTML, parámetro implícito en `lineNumbers` |
+
+Pendiente tras esta fase: retirar el pin RC de TypeScript cuando TS 7.1 estable exista, Lighthouse CI con badge reproducible y manifiesto del registro firmado (sin claves en el repo).
+
 ---
 
 ## 1. Lo que está bien (verificado, no asumido)

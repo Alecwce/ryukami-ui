@@ -6,7 +6,7 @@ export interface Feature {
   tag: string;
   description: string;
   glyph?: string;
-  variant?: 'crimson' | 'cyan' | 'gold' | 'emerald';
+  variant?: 'crimson' | 'cyan' | 'gold';
 }
 
 export interface Props {
@@ -44,7 +44,7 @@ const {
       tag: 'APPSEC',
       description: 'Instalador autónomo con verificación de firma hash y prevención estricta de Path Traversal.',
       glyph: '[04]',
-      variant: 'emerald',
+      variant: 'gold',
     },
   ],
   class: className = '',
@@ -55,7 +55,7 @@ const {
   <div class="flex items-center justify-between border-b-2 border-black dark:border-slate-800 pb-3">
     <div class="flex items-center gap-2">
       <span class="w-2.5 h-2.5 bg-scorch-gold border border-black inline-block"></span>
-      <Badge variant="emerald">FEATURE_MATRIX</Badge>
+      <Badge variant="gold">FEATURE_MATRIX</Badge>
     </div>
     <span class="text-[10px] text-muted font-bold">{features.length} FEATURES</span>
   </div>

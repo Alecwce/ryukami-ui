@@ -6,6 +6,12 @@
     },
     "types": []
   },
-  "include": ["src/**/*.ts"],
+  "contentMappers": [
+    {
+      "package": "@astrojs/ts-content-mapper",
+      "extensions": [".astro"]
+    }
+  ],
+  "include": ["src/**/*.ts", "src/**/*.astro"],
   "exclude": ["dist", "node_modules"]
 }

@@ -16,7 +16,7 @@ const { title, code, slug: propSlug, status = "ASCII READY", cli, propsDoc } = A
 const derivedSlug = propSlug || title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const snippets = getMultiFrameworkSnippets(derivedSlug, code);
 const uniqueId = `preview-${Math.random().toString(36).substring(2, 9)}`;
-const lineNumbers = (text) =>
+const lineNumbers = (text: string) =>
   text.trim().split('\n').map((_, i) => String(i + 1).padStart(2, '0')).join('\n');
 ---
 
@@ -130,7 +130,7 @@ const lineNumbers = (text) =>
       </span>
     </div>
 
-    <!-- Paneles de código: numeración en un <pre> aparte para no inflar el DOM -->
+    <!-- Paneles de código: numeración en un PRE aparte para no inflar el DOM -->
     <div class="framework-pane framework-pane-astro p-4 flex gap-3">
       <pre class="select-none text-right text-slate-400 text-[11px] font-bold leading-5 shrink-0 m-0" aria-hidden="true">{lineNumbers(snippets.astro)}</pre>
       <pre class="whitespace-pre font-mono leading-5 text-slate-200 m-0 flex-1 min-w-0">{snippets.astro.trim()}</pre>
@@ -144,8 +144,6 @@ const lineNumbers = (text) =>
     <div class="framework-pane framework-pane-html hidden p-4 flex gap-3">
       <pre class="select-none text-right text-slate-400 text-[11px] font-bold leading-5 shrink-0 m-0" aria-hidden="true">{lineNumbers(snippets.html)}</pre>
       <pre class="whitespace-pre font-mono leading-5 text-slate-200 m-0 flex-1 min-w-0">{snippets.html.trim()}</pre>
-    </div>
-      </div>
     </div>
   </div>
 

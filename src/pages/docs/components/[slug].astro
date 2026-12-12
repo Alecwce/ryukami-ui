@@ -213,7 +213,7 @@ const snippetsByFramework = getMultiFrameworkSnippets(comp.slug, cleanUsageCode)
 
           {comp.slug === 'skeleton' && (
             <div class="w-full max-w-md space-y-3">
-              <Skeleton lines={3} label="FETCHING_TELEMETRY" variant="cyan" />
+              <Skeleton lines={3} label="FETCHING_TELEMETRY" />
             </div>
           )}
 
@@ -388,8 +388,8 @@ const snippetsByFramework = getMultiFrameworkSnippets(comp.slug, cleanUsageCode)
               <BentoGrid
                 columns={2}
                 items={[
-                  { title: '0xVAULT // OBSIDIAN', subtitle: 'W3C TOKENS', metric: '35 MODS', badge: 'SYNCED', span: '1', variant: 'crimson' },
-                  { title: '0xSHA256 // GUARD', subtitle: 'INTEGRITY', metric: '100% PASS', badge: 'VERIFIED', span: '1', variant: 'cyan' },
+                  { title: '0xVAULT // OBSIDIAN', subtitle: 'W3C TOKENS', metric: '35 MODS', badge: 'SYNCED', description: 'Tokens de diseño W3C Obsidian, exportables a cualquier stack.', span: '1', variant: 'crimson' },
+                  { title: '0xSHA256 // GUARD', subtitle: 'INTEGRITY', metric: '100% PASS', badge: 'VERIFIED', description: 'Verificación SHA-256 fail-closed de cada archivo instalado.', span: '1', variant: 'cyan' },
                 ]}
               />
             </div>
