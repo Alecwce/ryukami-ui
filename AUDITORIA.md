@@ -108,6 +108,8 @@ Pendiente tras esta fase: retirar el pin RC de TypeScript cuando TS 7.1 estable 
 
 Lighthouse CI y firma del registro se implementaron a continuación: workflow `lighthouse.yml` (mobile, a11y ≥ 0.90 como error; badge del README corregido a los mínimos medidos) y workflow `sign-registry.yml` con firma keyless de Sigstore/cosign sobre `public/r/registry.json` (sin claves privadas en el repo; firma y bundle como artefactos de cada run).
 
+Suite E2E con Playwright (`e2e/smoke.spec.ts`, workflow `e2e.yml`): navegador real contra el build — tabs PREVIEW/CODE/PROPS de ComponentPreview (habría cazado el bug de markup de Fase 6), paleta Ctrl+K con filtro y Escape, toggle de tema y modal de documentación. Sirve `dist/` con `scripts/serve-dist.mjs` porque `astro preview` se demoniza en Astro 7 y Playwright lo interpreta como servidor muerto.
+
 ---
 
 ## 1. Lo que está bien (verificado, no asumido)

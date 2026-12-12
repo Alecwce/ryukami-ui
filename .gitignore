@@ -24,3 +24,5 @@ lighthouse-report.*
 
 # Playwright artifacts
 .playwright-cli/
+test-results/
+playwright-report/
