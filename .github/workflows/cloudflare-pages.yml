@@ -38,6 +38,10 @@ jobs:
       - name: Build CLI Registry (35 Modules) & Astro Static Output
         run: pnpm build
 
+      - name: Warn if Cloudflare secrets are missing
+        if: ${{ env.CLOUDFLARE_API_TOKEN == '' }}
+        run: echo "::warning title=Deploy omitido::Falta el secreto CLOUDFLARE_API_TOKEN en GitHub; este run NO actualizo Cloudflare. Despliega con 'pnpm run pages:deploy' desde local o configura el secreto."
+
       - name: Deploy to Cloudflare Pages (if secrets configured)
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != '' }}
         run: npx --yes wrangler pages deploy dist --project-name=ryukami-ui --branch=main
